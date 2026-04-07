@@ -5,12 +5,6 @@
   <img src="https://readme.u14.app/api/github/top-langs?userId=u1UfF2nKq8DA8UIPKfqMeqF4ihxg3d8a" alt="Top Languages" width="48%" />
 </div>
 
-## About Me
-
-AlphaDu is a builder based in Shenzhen & Hong Kong, affiliated with HKCRC. 
-
-Active on GitHub since 2015, with a strong focus on hands-on development. Over the last 90 days, contributed across 8 public repositories on 13 active days, primarily through direct commits (98.4% of contributions). Recent work spans TypeScript, Vue, JavaScript, Dart, and C++, with emphasis on rendering-2d-graphics and related topics.
-
 ## Tech Stack
 
 ### Languages
